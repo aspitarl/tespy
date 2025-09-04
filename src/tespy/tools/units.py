@@ -43,6 +43,7 @@ class Units:
             "area": "m2",
             "thermal_conductivity": "W/m/K",
             "heat_transfer_coefficient": "W/K",
+            'mass': 'kg', #TODO: how to add arbitrary units?
             # None is the default if not quantity is supplied
             None: "1"
         }
